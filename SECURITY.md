@@ -13,5 +13,5 @@
 如果你在 `https://bestaitop.com` 上发现任何潜在安全问题（例如 XSS、SSRF、CSP 绕过或异常信息泄露）：
 
 - **请勿在公开 Issue 中直接披露可复现的攻击载荷**。
-- 请优先使用 GitHub 的 **Private Vulnerability Reporting**（仓库页面 → `Security` → `Report a vulnerability`）私密提交，或通过邮件联系维护者。
+- 请使用 GitHub 的 **Private Vulnerability Reporting**（仓库页面 → `Security` → `Report a vulnerability`）私密提交。
 - 我们会在收到报告后尽快核实并修复。
