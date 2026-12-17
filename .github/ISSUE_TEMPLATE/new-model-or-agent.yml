@@ -1,0 +1,35 @@
+name: "🆕 申请收录新模型或 Agent"
+description: 推荐 BestAITop 新增某个新发布的模型、Coding Agent 或 AI IDE
+title: "[收录申请] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 收录类型
+      options:
+        - AI 大模型（LLM）
+        - 多模态模型（图 / 视 / 音）
+        - Coding Agent / AI IDE
+        - 官方订阅套餐
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 名称与厂商
+      placeholder: 例如：Cursor / Windsurf / Model X (Vendor)
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: 官方主页或评测/价格链接
+      placeholder: https://...
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由与关键特性
+      placeholder: 简单说明它的核心特点、支持的模型接口或公开基准来源
+    validations:
+      required: true

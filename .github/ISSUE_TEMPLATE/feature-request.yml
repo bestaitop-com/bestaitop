@@ -1,0 +1,19 @@
+name: "💡 功能建议与体验反馈"
+description: 提出新功能想法、交互优化或对比维度建议
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你的使用场景
+      placeholder: 例如：平时经常在两款 Agent 之间对比……
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的功能或改进效果
+      placeholder: 具体希望增加什么能力或优化哪块布局
+    validations:
+      required: true

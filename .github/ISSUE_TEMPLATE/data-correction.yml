@@ -1,0 +1,32 @@
+name: "🔧 数据纠错 / 价格与口径更新"
+description: 反馈榜单信息误差、官方订阅调价、Agent 协议或功能更新
+title: "[数据纠错] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: page
+    attributes:
+      label: 所属页面
+      options:
+        - AI 模型综合榜 (/)
+        - Agent 榜 (/harness)
+        - 官方订阅比价 (/subscriptions)
+        - 多模态榜 (/media)
+        - API 检测与雷达 (/detect)
+        - 细分领域 / 帕累托 (/domains, /pareto)
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前页面显示的内容
+      placeholder: 描述你看到的旧信息或误差
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 正确的最新信息与依据链接
+      placeholder: 附上官方公告、文档或截图说明，方便我们快速核实更新
+    validations:
+      required: true
